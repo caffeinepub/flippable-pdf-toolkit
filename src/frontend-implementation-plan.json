@@ -1,0 +1,25 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Fix TanStack Router infinite loop by mounting RouterProvider once and using Outlet correctly",
+  "requirements": [
+    {
+      "id": "REQ-10",
+      "summary": "Refactor TanStack Router setup to mount a single RouterProvider and render child routes via TanStack Router's Outlet in the root layout to prevent routing recursion and blank page.",
+      "acceptanceCriteria": [
+        "The app renders (no blank page) when loading the live site root route ('/').",
+        "There is exactly one <RouterProvider> mount in the React render tree (App mounts it; route components do not mount their own RouterProvider).",
+        "The root layout route uses TanStack Router's <Outlet> (imported from '@tanstack/react-router') to render child routes.",
+        "All existing routes ('/', '/convert', '/compress', '/merge', '/extract', '/premium', '/payment-success', '/payment-failure') continue to render their pages correctly under the shared Header/Footer layout.",
+        "No React infinite render loop or routing recursion occurs in the console."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Replace the locally-defined Outlet component (currently returning a RouterProvider) with TanStack Router's Outlet import, and ensure RouterProvider is mounted exactly once from App. Update imports to include Outlet from '@tanstack/react-router' and remove the custom Outlet function to eliminate recursive RouterProvider mounting while keeping the existing route tree and shared Header/Footer/Toaster root layout."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Build a fast, clean PDF toolkit app with a simple UI, no login, and a paid premium tier for unlimited use.",
+  "architectural_notes": [
+    "Ensure TanStack Router is mounted only once (single RouterProvider); root route should render the real <Outlet> rather than a custom component that re-mounts the router."
+  ],
+  "known_issues": [
+    "Live page renders blank due to TanStack Router being mounted twice (infinite routing loop)."
+  ],
+  "isFixRequest": true,
+  "existing_features": [
+    {
+      "id": "feature-create-a-no-login-pdf-toolkit-app-home-screen-that-clearly-presents-four-tools-convert-pdf-to-word-compress-pdf-merge-pdfs-and-extract-images-provide-a-simple-fast-workflow-with-drag-and-drop-file-input-and-obvious-primary-actions",
+      "title": "Create a no-login PDF toolkit app home screen that clearly presents four tools: Convert PDF to Word, Compress PDF, Merge PDFs, and Extract Images; provide a simple, fast workflow with drag-and-drop file input and obvious primary actions.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-convert-pdf-to-word-functionality-that-accepts-a-pdf-file-and-outputs-a-downloadable-word-document-docx-with-progress-indication-and-clear-error-messaging-for-unsupported-pdfs",
+      "title": "Implement “Convert PDF to Word” functionality that accepts a PDF file and outputs a downloadable Word document (DOCX) with progress indication and clear error messaging for unsupported PDFs.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-compress-pdf-functionality-that-accepts-a-pdf-file-lets-the-user-choose-a-compression-level-e-g-low-medium-high-and-outputs-a-downloadable-compressed-pdf-while-showing-original-vs-new-file-sizes",
+      "title": "Implement “Compress PDF” functionality that accepts a PDF file, lets the user choose a compression level (e.g., Low/Medium/High), and outputs a downloadable compressed PDF while showing original vs. new file sizes.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-merge-pdfs-functionality-that-accepts-multiple-pdf-files-allows-reordering-before-merge-and-outputs-a-single-downloadable-merged-pdf",
+      "title": "Implement “Merge PDFs” functionality that accepts multiple PDF files, allows reordering before merge, and outputs a single downloadable merged PDF.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-extract-images-functionality-that-accepts-a-pdf-file-extracts-embedded-images-and-provides-a-single-downloadable-zip-containing-the-extracted-images-and-or-a-per-image-download-option-with-a-preview-list",
+      "title": "Implement “Extract images” functionality that accepts a PDF file, extracts embedded images, and provides a single downloadable ZIP containing the extracted images (and/or a per-image download option), with a preview list.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-all-pdf-processing-is-handled-without-requiring-user-accounts-and-without-storing-user-documents-server-side-any-backend-usage-should-be-limited-to-premium-usage-entitlement-and-app-metadata-not-document-contents",
+      "title": "Ensure all PDF processing is handled without requiring user accounts and without storing user documents server-side; any backend usage should be limited to premium/usage entitlement and app metadata (not document contents).",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-paid-premium-tier-that-unlocks-unlimited-use-implement-a-purchase-flow-and-an-entitlement-mechanism-that-works-without-user-accounts-and-gate-free-usage-with-a-clear-simple-limit-and-upgrade-prompt",
+      "title": "Add a paid premium tier that unlocks unlimited use: implement a purchase flow and an entitlement mechanism that works without user accounts, and gate free usage with a clear, simple limit and upgrade prompt.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-and-apply-a-coherent-fast-clean-visual-theme-across-the-app-layout-typography-spacing-components-with-a-distinct-style-keep-the-ui-minimal-and-highly-scannable-avoid-blue-purple-as-primary-colors",
+      "title": "Design and apply a coherent “fast & clean” visual theme across the app (layout, typography, spacing, components) with a distinct style; keep the UI minimal and highly scannable (avoid blue/purple as primary colors).",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-generated-static-image-assets-app-icon-simple-hero-illustration-and-render-them-in-the-ui-e-g-header-favicon-app-icon-usage-and-landing-hero-from-frontend-public-assets-generated-no-backend-routing",
+      "title": "Add generated static image assets (app icon + simple hero illustration) and render them in the UI (e.g., header/favicon/app icon usage and landing hero) from frontend/public/assets/generated (no backend routing).",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-fix-the-tanstack-router-setup-so-the-application-mounts-a-single-routerprovider-and-the-root-route-renders-the-real-outlet-from-tanstack-router-eliminating-the-infinite-routing-loop-that-causes-a-blank-live-page",
+      "title": "Fix the TanStack Router setup so the application mounts a single <RouterProvider> and the root route renders the real <Outlet> from TanStack Router, eliminating the infinite routing loop that causes a blank live page.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Convert PDF to Word",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Compress PDF files",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Merge multiple PDF files",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Extract images from PDFs",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Simple UI focused on fast, clean PDF workflows",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "No-login experience (no account required)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Paid premium tier enabling unlimited use",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Flippable PDF Toolkit",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

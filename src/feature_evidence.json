@@ -1,0 +1,26 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-fix-the-tanstack-router-setup-so-the-application-mounts-a-single-routerprovider-and-the-root-route-renders-the-real-outlet-from-tanstack-router-eliminating-the-infinite-routing-loop-that-causes-a-blank-live-page",
+      "featureTitle": "Fix the TanStack Router setup so the application mounts a single <RouterProvider> and the root route renders the real <Outlet> from TanStack Router, eliminating the infinite routing loop that causes a blank live page.",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "stripe@3.0.0",
+        "http-outcalls@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "authorization@4.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

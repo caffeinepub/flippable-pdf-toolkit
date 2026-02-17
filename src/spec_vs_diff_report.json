@@ -1,0 +1,23 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-17T12:10:36.033Z",
+  "summary": "REQ-10 appears to be implemented in `frontend/src/App.tsx` by centralizing TanStack Router creation and mounting a single `RouterProvider` in `App`, with the root route using TanStack Router’s real `<Outlet />` inside a shared Header/Footer layout. All specified paths (`/`, `/convert`, `/compress`, `/merge`, `/extract`, `/premium`, `/payment-success`, `/payment-failure`) are defined as child routes under the root route in the diff provided.",
+  "missing_requirements": [
+    {
+      "id": "REQ-10",
+      "requirement": "There is exactly one <RouterProvider> mount in the React render tree (App mounts it; route components do not mount their own RouterProvider).",
+      "reason": "The diff shows `App` mounts `RouterProvider` once, but the provided diff summary does not include other route/page components, so it cannot be verified from the diff summary alone that none of those components mount an additional `RouterProvider`.",
+      "evidence": [
+        "frontend/src/App.tsx (shows one RouterProvider in App, but no visibility into other components)"
+      ]
+    }
+  ],
+  "hallucinated_features": [],
+  "confidence": 0.72,
+  "changed_files": [
+    "frontend-file-summaries.txt",
+    "frontend/src/App.tsx",
+    "project_state.json"
+  ]
+}
